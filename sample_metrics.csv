@@ -1,0 +1,7 @@
+clip_id,format,platform,views,likes,shares,watch_time_pct
+c1,zoom_caption,tiktok,10000,1200,300,55
+c2,zoom_caption,reels,8000,900,200,50
+c3,caption_only,tiktok,9000,400,50,30
+c4,caption_only,shorts,7000,300,40,28
+c5,zoom_caption,shorts,6000,700,150,52
+c6,caption_only,reels,5000,200,20,25
